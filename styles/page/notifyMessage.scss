@@ -1,0 +1,111 @@
+.verify-otp {
+  .modal-form {
+    width: 100%;
+    border-radius: 8px;
+    background-color: #fff;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 48px;
+  }
+  .image-header {
+    width: 80px;
+    height: 80px;
+    position: relative;
+    margin: 16px auto;
+  }
+  .text-title {
+    font-size: 32px;
+    color: #111;
+  }
+  .text-description {
+    font-size: 14px;
+    line-height: 1.71;
+    margin: 0px 0px 16px 0px;
+    color: #111110;
+  }
+  a{
+    color: black;
+  }
+  .description-text {
+    margin: 0px;
+    padding: 10px;
+    background-color: $gray-light;
+    font-size: 14px;
+    border-bottom-style: dotted;
+    border-bottom-color: rgba(17, 17, 17, 0.4);
+    width: 500px;
+    border-width: 2px;
+  }
+
+  .form-control {
+    -webkit-transition: none;
+    transition: none;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    margin: 40px auto;
+  }
+
+  .form-control:focus {
+    color: #3F4254;
+    background-color: #ffffff;
+    border-color: #884377;
+    outline: 0;
+  }
+
+  .form-control.form-control-solid {
+    background-color: #F3F6F9;
+    border-color: #F3F6F9;
+    color: #3F4254;
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    border-bottom: 2px solid black;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .form-control.form-control-solid.active,
+  .form-control.form-control-solid.focus {
+    background-color: #EBEDF3;
+    border-color: #EBEDF3;
+    color: #3F4254;
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+}
+
+@media (min-width: $screen-mb-320) {
+
+}
+
+@media (min-width: $screen-mb-375) {
+  .verify-otp {
+    .form-control {
+      width: 40px;
+      height: 40px;
+    }
+
+    .form-control.form-control-solid {
+      font-size: 20px;
+    }
+  }
+}
+
+@media (min-width: $screen-sm-min) {
+
+}
+
+// Medium devices (tablets, 768px and up)
+@media (min-width: $screen-md-min) {
+
+}
+// Large devices (desktops, 992px and up)
+@media (min-width: $screen-lg-min) {
+}
+
+// X-Large devices (large desktops, 1200px and up)
+@media (min-width: $screen-xl-min) {
+}
+
+// XX-Large devices (larger desktops, 1400px and up)
+@media (min-width: $screen-xxl-min) {
+
+}

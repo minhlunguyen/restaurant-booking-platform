@@ -1,0 +1,286 @@
+.restaurant-menu{
+  .item-menu:last-child{
+    border-bottom: unset;
+  }
+}
+.restaurant-detail,.restaurant-menu {
+  width: 375px;
+  padding: 0 0 16px;
+  font-size: 12px;
+  color: #9c9c9c;
+  .back-to-top {
+    bottom: 68px;
+  }
+  .row {
+    margin: 0px;
+    padding: 0px 16px;
+  }
+
+  .btn-top {
+    color: white;
+    width: 57px;
+    background: black;
+    border-radius: 20px;
+    font-size: 12px;
+  }
+  .item-day-enable{
+    cursor: pointer;
+  }
+  .item-day-enable:hover{
+    background-color: #ddd !important;
+  }
+  .menu-link {
+    .col-3 {
+      height: 32px;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      padding: 5px;
+    }
+    a{
+      color: #9c9c9c;
+      cursor: pointer;
+      text-decoration: unset;
+    }
+  }
+
+  .list-item-calender {
+    .calender-item:nth-child(6) {
+      color: #0066cc;
+    }
+
+    .calender-item:nth-child(7) {
+      color: #cc3300;
+    }
+
+    .calender-item {
+      background-color: #fff;
+      flex: 0 0 14.3%;
+      border: solid 1px #eee;
+      height: 48px;
+      justify-content: center !important;
+
+      .icon-menu {
+        width: 16px;
+        height: 16px;
+        margin: 0;
+      }
+    }
+    .lite-calender-item {
+      width: 52px;
+      height: auto;
+      flex: inherit !important;
+      color: #3a3a3a !important;
+      font-size: 12px;
+    }
+    .calendar-show-more {
+      height: 30px;
+    }
+  }
+
+  .day-name {
+    padding: 0px 13px;
+    div:nth-child(6) {
+      color: #0066cc;
+    }
+    div:nth-child(7) {
+      color: #cc3300;
+    }
+  }
+  .title {
+    font-size: 18px;
+    color: black;
+  }
+
+  .pickup-content {
+    color: #3a3a3a;
+    .pickup-title {
+      font-size: 12px;
+    }
+    .pickup-content {
+      font-size: 11px;
+    }
+  }
+  .checkpoint-content {
+    height: 16px;
+    width: auto;
+    //height: 16px;
+    margin: 0 4px 0 0;
+    padding: 0 7px;
+    border-radius: 4px;
+    border: solid 1px #d3d3d3;
+    background-color: #fff;
+    .checkpoint-text {
+      font-size: 10px;
+      color: #3a3a3a;
+    }
+  }
+  .description-restaurant {
+    .text-description {
+      color: #3a3a3a;;
+      font-size: 14px;
+      line-height: 1.43;
+    }
+
+    .restaurant-img {
+      width: 109px;
+      height: 109px;
+      position: relative;
+
+      img {
+        border-radius: 5px;
+      }
+    }
+  }
+  .item-menu {
+    color: black;
+    line-height: 1.4;
+    border-bottom: 1px solid #e3e0e0;;
+
+    .course-img {
+      width: 120px;
+      height: 88px;
+      position: relative;
+
+      img {
+        border-radius: 4px;
+      }
+    }
+
+    .course-right {
+      display: flex;
+      flex-direction: row-reverse;
+    }
+  }
+  .old-price{
+    text-decoration-line: line-through;
+    font-size: 12px;
+    color:#9c9c9c;
+    text-underline: #9c9c9c;
+  }
+  .title-course {
+    cursor: pointer;
+    font-size: 16px;
+    color: black;
+  }
+  .info-restaurant, .location-restaurant {
+    .icon-middle{
+      vertical-align: -3px;
+    }
+    font-size: 14px;
+    color: #3a3a3a;
+  }
+
+  .location-restaurant {
+    margin-bottom: 90px;
+  }
+  .google-map {
+    div {
+      max-width: 343px;
+      max-height: 343px;
+    }
+  }
+  .favorite-restaurant{
+    border: 1px solid #d3d3d3;
+    height: 40px;
+    border-radius: 50%;
+    width: 40px;
+    .icon-heart, .icon-heart-outline{
+      position: relative;
+      top: 8px;
+      left: 3px;
+    }
+    .map-img{
+      width: 40px;
+      height: 40px;
+      position: relative;
+    }
+  }
+
+  .price-info {
+    i {
+      display: inline-block;
+      box-shadow: 0 0 2px #888;
+      padding: 0.5em 0.6em;
+    }
+  }
+  .div-btn-fixed{
+    width: 343px;
+    .btn-fixed{
+      position: fixed;
+      width: inherit;
+      bottom: 16px;
+    }
+  }
+
+}
+.restaurant-menu{
+  font-size: 12px;
+  .bg-header{
+    height: 56px;
+  }
+}
+.menu-detail-modal{
+  .row {
+    margin: 0px;
+    padding: 0px 4px;
+  }
+  .old-price{
+    text-decoration-line: line-through;
+    font-size: 12px;
+    color:#9c9c9c;
+    text-underline: #9c9c9c;
+    margin-top: 6px;
+  }
+  .item-img {
+    width: 100%;
+    height: 267px;
+    position: relative;
+  }
+  .bg-header{
+    height: 56px;
+  }
+  .course-name{
+    font-size: 18px;
+    color: #000;
+    text-shadow: 0.1px 0.1px #000;
+  }
+}
+@media (min-width: $screen-mb-320) {
+
+}
+
+@media (min-width: $screen-mb-375) {
+
+}
+
+@media (min-width: $screen-ios-428) {
+  .restaurant-detail, .restaurant-menu {
+    .google-map {
+      div {
+        max-width: 396px;
+        max-height: 396px;
+      }
+    }
+  }
+}
+@media (min-width: $screen-sm-min) {
+
+}
+
+// Medium devices (tablets, 768px and up)
+@media (min-width: $screen-md-min) {
+}
+
+// Large devices (desktops, 992px and up)
+@media (min-width: $screen-lg-min) {
+}
+
+// X-Large devices (large desktops, 1200px and up)
+@media (min-width: $screen-xl-min) {
+}
+
+// XX-Large devices (larger desktops, 1400px and up)
+@media (min-width: $screen-xxl-min) {
+
+}

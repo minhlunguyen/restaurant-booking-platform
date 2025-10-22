@@ -1,0 +1,599 @@
+.employee-reservation-details {
+  padding: 0 0 16px;
+  background-color: #f7f7f7;
+  font-size: 12px;
+  line-height: 16px;
+  font-family: 'Inter', sans-serif;
+
+  .loading {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .subject {
+    height: 56px;
+    background-color: #fff;
+    position: relative;
+    z-index: 1;
+
+    h3 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 14px;
+      font-weight: bold;
+      font-stretch: normal;
+      font-style: normal;
+      line-height: 1.43;
+      letter-spacing: normal;
+      color: #000;
+    }
+
+    span {
+      position: absolute;
+      top: 50%;
+      left: 5%;
+      transform: translate(-50%, -50%);
+      background-image: url('../../public/icons/arrow-left.svg');
+      background-repeat: no-repeat;
+      object-fit: contain;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+  }
+
+  .booking-status {
+    ul {
+      list-style: none;
+      height: 48px;
+      margin: 0 auto;
+      padding: 12px 16px 12px 22px;
+
+      li {
+        display: inline-block;
+        width: 70%;
+        color: #9c9c9c;
+
+        &:last-child {
+          width: 30%;
+          text-align: right;
+
+          span {
+            height: 24px;
+            padding: 4px 16px;
+            border-radius: 20px;
+            background-color: #000;
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+
+  .row {
+    margin: 0;
+    padding: 0;
+    clear: both;
+
+    * {
+      margin: 0;
+      padding: 0;
+    }
+  }
+
+  .section-box {
+    margin: 0 0 16px;
+    padding: 16px;
+    background-color: #fff;
+  }
+
+  .basic-info {
+    margin-bottom: 0;
+
+    .left {
+      width: 120px;
+      border-radius: 4px;
+      overflow: hidden;
+      float: left;
+    }
+
+    .right {
+      margin-left: 16px;
+      width: calc(100% - 120px - 16px);
+      float: right;
+
+      h3 {
+        font-size: 14px;
+        font-weight: bold;
+        font-stretch: normal;
+        font-style: normal;
+        line-height: 1.43;
+        letter-spacing: normal;
+        color: #000;
+      }
+
+      .station {
+        margin-top: 8px;
+
+        span {
+          &::after {
+            content: '/';
+            padding: 0 5px;
+          }
+
+          &:nth-child(2) {
+            background-image: url('../../public/icons/ico-train.svg');
+            background-repeat: no-repeat;
+            object-fit: contain;
+            padding-left: 18px;
+
+            &::after {
+              content: '/';
+            }
+          }
+
+          &:last-child {
+            &::after {
+              content: '';
+            }
+          }
+        }
+      }
+
+      .rating-box {
+        margin-top: 8px;
+        word-wrap: normal !important;
+        word-break: normal !important;
+
+        strong {
+          font-size: 16px;
+          padding-left: 4px;
+        }
+
+        .stars-container {
+          position: relative;
+          display: inline-block;
+          color: transparent;
+          font-size: 16px;
+        }
+
+        .stars-container:before {
+          position: absolute;
+          top: 0;
+          left: 0;
+          content: '★★★★★';
+          color: lightgray;
+        }
+
+        .stars-container:after {
+          position: absolute;
+          top: 0;
+          left: 0;
+          content: '★★★★★';
+          color: rgb(255, 187, 0);
+          overflow: hidden;
+        }
+
+        @for $i from 1 through 100 {
+          .stars-#{$i}:after {
+            width: $i * 1%;
+          }
+        }
+
+        .stars-0:after {
+          width: 0%;
+        }
+
+        .stars-10:after {
+          width: 10%;
+        }
+
+        .stars-20:after {
+          width: 20%;
+        }
+
+        .stars-30:after {
+          width: 30%;
+        }
+
+        .stars-40:after {
+          width: 40%;
+        }
+
+        .stars-50:after {
+          width: 50%;
+        }
+
+        .stars-60:after {
+          width: 60%;
+        }
+
+        .stars-70:after {
+          width: 70%;
+        }
+
+        .stars-80:after {
+          width: 80%;
+        }
+
+        .stars-90:after {
+          width: 90%;
+        }
+
+        .stars-100:after {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  .basic-visiting {
+    padding-top: 0;
+    font-size: 14px;
+    color: #3a3a3a;
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      li {
+        display: inline-block;
+      }
+
+      &:first-child {
+        padding-top: 16px;
+        border-top: 1px solid #eee;
+
+        li {
+          border-right: 1px solid #d3d3d3;
+          padding-right: 16px;
+          margin-right: 16px;
+
+          &:last-child {
+            padding-right: 0;
+            margin-right: 0;
+            border-right: 0;
+          }
+        }
+      }
+
+      &:last-child {
+        margin-top: 16px;
+      }
+    }
+
+    .icon {
+      padding-left: 28px;
+      background-repeat: no-repeat;
+      object-fit: contain;
+      background-position: left center;
+    }
+
+    .calendar {
+      background-image: url('../../public/icons/ico-calendar.svg');
+    }
+
+    .clock {
+      background-image: url('../../public/icons/ico-clock.svg');
+    }
+
+    .people {
+      background-image: url('../../public/icons/ico-people.svg');
+    }
+
+    .seat {
+      background-image: url('../../public/icons/ico-seat.svg');
+    }
+
+    .smoke {
+      background-image: url('../../public/icons/ico-smoke.svg');
+      margin-left: 5px;
+      padding: 0;
+      background-position: 16px;
+
+      &::before {
+        content: '  •  ';
+        padding: 0 30px 0 5px;
+      }
+    }
+  }
+
+  .booking-detail {
+    font-size: 14px;
+    font-weight: 500;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.43;
+    letter-spacing: normal;
+    color: #3a3a3a;
+
+    .item {
+      margin-top: 18px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #eee;
+
+      &:first-child {
+        margin-top: 0;
+      }
+
+      &:last-child {
+        padding-bottom: 0;
+        border-bottom: 0;
+      }
+    }
+
+    .icon {
+      padding-left: 28px;
+      background-repeat: no-repeat;
+      object-fit: contain;
+    }
+
+    .content {
+      padding-left: 28px;
+      margin-top: 8px;
+
+      tr {
+        td {
+          &:last-child {
+            padding-left: 16px;
+          }
+        }
+      }
+    }
+
+    .visitor {
+      background-image: url('../../public/icons/ico-people.svg');
+    }
+
+    .purpose {
+      background-image: url('../../public/icons/ico-purpose.svg');
+    }
+
+    .payment {
+      background-image: url('../../public/icons/ico-payment.svg');
+    }
+  }
+
+  .course-detail {
+    .icon {
+      padding-left: 28px;
+      background-repeat: no-repeat;
+      object-fit: contain;
+      background-image: url('../../public/icons/ico-menu.svg');
+      font-size: 14px;
+      font-weight: 500;
+      font-stretch: normal;
+      font-style: normal;
+      line-height: 1.43;
+      letter-spacing: normal;
+      color: #3a3a3a;
+    }
+
+    .left {
+      width: 60px;
+      float: left;
+      overflow: hidden;
+      border-radius: 4px;
+
+      img {
+        width: 60px;
+      }
+    }
+
+    .right {
+      margin-left: 16px;
+      width: calc(100% - 60px - 16px);
+      float: right;
+    }
+
+    .item {
+      margin-top: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #eee;
+
+      &:first-child {
+        margin-top: 24px;
+      }
+
+      &:last-child {
+        padding-bottom: 0;
+        border-bottom: 0;
+      }
+
+      h3 {
+        font-size: 14px;
+        font-weight: normal;
+        font-stretch: normal;
+        font-style: normal;
+        line-height: 1.43;
+        letter-spacing: normal;
+        color: #000;
+      }
+
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+
+        li {
+          display: inline-block;
+          width: 40%;
+          font-size: 12px;
+          font-weight: normal;
+          font-stretch: normal;
+          font-style: normal;
+          line-height: 1.33;
+          letter-spacing: normal;
+          color: #777;
+          margin-top: 8px;
+
+          &:last-child {
+            width: 60%;
+            text-align: right;
+            color: #3a3a3a;
+          }
+        }
+      }
+    }
+  }
+
+  .summary {
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      li {
+        display: inline-block;
+        width: 60%;
+        font-size: 12px;
+        font-weight: normal;
+        font-stretch: normal;
+        font-style: normal;
+        line-height: 1.33;
+        letter-spacing: normal;
+        color: #3a3a3a;
+        margin-top: 16px;
+
+        &:last-child {
+          width: 40%;
+          text-align: right;
+        }
+      }
+
+      &:nth-child(2) {
+        margin-top: 16px;
+        border-top: 1px solid #eee;
+
+        li {
+          font-size: 14px;
+
+          &:last-child {
+            font-weight: bold;
+          }
+        }
+      }
+
+      &:last-child {
+        li {
+          &:last-child {
+            text-align: left;
+          }
+        }
+      }
+    }
+  }
+
+  .contact-detail {
+    padding: 16px;
+    padding-top: 0;
+    background-color: #f7f7f7;
+
+    h3 {
+      font-size: 16px;
+      font-weight: 500;
+      font-stretch: normal;
+      font-style: normal;
+      line-height: 1.5;
+      letter-spacing: normal;
+      color: #000;
+      margin: 0;
+      padding: 0;
+    }
+
+    .content {
+      padding: 16px;
+      margin-top: 16px;
+      border-radius: 8px;
+      background-color: #fff;
+
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+
+        li {
+          display: inline-block;
+          width: 40%;
+          font-size: 14px;
+          font-weight: 500;
+          font-stretch: normal;
+          font-style: normal;
+          line-height: 1.43;
+          letter-spacing: normal;
+          color: #3a3a3a;
+          margin-top: 8px;
+
+          &:last-child {
+            width: 60%;
+            font-weight: normal;
+          }
+        }
+
+        &:first-child {
+          li {
+            margin-top: 0;
+          }
+        }
+
+        .icon {
+          padding-left: 28px;
+          background-repeat: no-repeat;
+          object-fit: contain;
+        }
+
+        .people {
+          background-image: url('../../public/icons/ico-people.svg');
+        }
+
+        .email {
+          background-image: url('../../public/icons/ico-mail.svg');
+        }
+
+        .phone {
+          background-image: url('../../public/icons/ico-phone.svg');
+        }
+      }
+    }
+  }
+
+  .button-handler {
+    padding: 16px 15px 16px 16px;
+
+    h3 {
+      position: relative;
+      height: 48px;
+      margin: 0 auto;
+      text-align: center;
+      border-radius: 4px;
+      background-color: #eaeaea;
+      font-size: 16px;
+      font-weight: 500;
+      font-stretch: normal;
+      font-style: normal;
+      line-height: normal;
+      letter-spacing: normal;
+      color: #000;
+      cursor: pointer;
+
+      span {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+    }
+  }
+}
+
+.custom-restaurant-info {
+  .basic-info {
+    padding: 0.25rem !important;
+    margin-top: 1rem !important;
+  }
+}

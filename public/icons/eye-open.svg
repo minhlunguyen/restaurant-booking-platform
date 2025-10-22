@@ -1,0 +1,9 @@
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" fill-rule="evenodd">
+        <path d="M0 0h24v24H0z"/>
+        <g fill-rule="nonzero">
+            <path d="M11.977 17.91a11.767 11.767 0 0 0 9.957-5.74.554.554 0 0 0 0-.523 11.767 11.767 0 0 0-9.957-5.738c-5.703 0-9.75 5.455-9.87 5.684a.521.521 0 0 0 0 .632c.12.24 4.167 5.684 9.87 5.684z" stroke="#020202" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M12 9.8a2.564 2.564 0 1 1 0 5.127A2.564 2.564 0 0 1 12 9.8z" fill="#000"/>
+        </g>
+    </g>
+</svg>

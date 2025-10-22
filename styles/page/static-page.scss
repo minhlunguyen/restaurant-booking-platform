@@ -1,0 +1,28 @@
+.privacy-page, .term-page {
+  .title{
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    margin: 24px 0;
+  }
+
+  .content-title{
+    font-weight: 500;
+    font-size: 16px;
+  }
+  .content-text{
+    font-size: 14px;
+    line-height: 1.71;
+    li{
+      margin: 6px 0px;
+      .ol-children{
+        margin-left: -5px;
+      }
+    }
+  }
+}
+.page-not-logged{
+  .bg-header{
+    height: 20px;
+  }
+}

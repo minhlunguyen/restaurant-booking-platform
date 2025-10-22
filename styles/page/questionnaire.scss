@@ -1,0 +1,140 @@
+.questionnaire-page {
+  overflow-x: hidden;
+  .voteBox {
+    width: 100%;
+    label {
+      width: 32px;
+      height: 24px;
+      padding: 0;
+      border-radius: 4px;
+    }
+    .btn-check:active+.point-ladder,
+    .btn-check:checked+.point-ladder,
+    .point-ladder:active {
+      background-color: #000;
+      color: #fff !important;
+      box-shadow: none !important;
+    }
+
+    .point-ladder {
+      background-color: #fff;
+      color: #000;
+      border-color: #d3d3d3;
+    }
+  }
+
+  .radio-label-vertical-wrapper {
+    padding-bottom: 13px;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+  }
+
+  .radio-label-vertical-wrapper:before {
+    content: ' ';
+    display: block;
+    width: 100%;
+    height: 30px;
+    position: absolute;
+    bottom: 0;
+  }
+
+  .radio-label-vertical-wrapper label:not(.radio-label-vertical) {
+    display: block;
+    width: 100%;
+  }
+
+  .radio-label-vertical {
+    position: relative;
+    display: inline-block;
+    vertical-align: middle;
+    padding: 0 27px;
+    text-align: center;
+    width: auto;
+  }
+
+  .radio-label-vertical input {
+    position: absolute;
+    top: 28px;
+    //left: 50%;
+    margin-left: -4.1px;
+    display: block;
+    cursor: pointer;
+  }
+
+  .zone-rating {
+    position: relative;
+    .box-rating {
+      position: absolute;
+      right: 0;
+      .questionnaire-rating {
+        border: 1px solid #d3d3d3;
+        height: 40px;
+        border-radius: 50%;
+        width: 40px;
+        margin: 0 16px 0 0;
+        padding: 7px;
+        display: inline-block;
+      }
+    }
+  }
+  .slideBox{
+    position: relative;
+    .slide-image-title {
+      position: absolute;
+      left: 20px;
+      bottom: 20px;
+      z-index: 999;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+    }
+  }
+  .modal-form{
+    padding-left: 6px;
+    padding-right: 6px;
+    .form-group{
+      label{
+        font-size: 14px;
+        margin-bottom: 20px;
+        font-weight: 500;
+        color: #3a3a3a;
+      }
+      input[type=radio] {
+        padding: unset;
+        width: 17px !important;
+        height: 17px !important;
+      }
+      .zone-rating{
+        label{
+          margin-top: 10px;
+          margin-bottom: unset;
+        }
+      }
+      .form-check-label{
+        font-weight: unset;
+        margin-bottom: 0px;
+      }
+        ::placeholder {
+          padding: 16px;
+        }
+    }
+  }
+  .limit-feedback{
+    font-size: 12px;
+    color: #777;
+  }
+  @media (max-width: $screen-mb-350) {
+    .modal-form {
+      .form-group {
+        label {
+          margin-bottom: 24px;
+        }
+      }
+      .zone-rating-text {
+        max-width: 180px;
+      }
+    }
+
+  }
+}

@@ -1,0 +1,84 @@
+.favourite-page {
+  .row {
+    margin: 0;
+    padding: 0;
+    clear: both;
+    * {
+      margin: 0;
+      padding: 0;
+    }
+  }
+  .section-box {
+    margin: 0 0 16px;
+    padding: 16px;
+    background-color: #fff;
+  }
+  .basic-info {
+    margin-bottom: 0;
+    .left {
+      width: 120px;
+      border-radius: 4px;
+      overflow: hidden;
+      float: left;
+    }
+    .right {
+      margin-left: 16px;
+      width: calc(100% - 120px - 16px);
+      float: right;
+      h3 {
+        font-size: 14px;
+        font-weight: bold;
+        font-stretch: normal;
+        font-style: normal;
+        line-height: 1.43;
+        letter-spacing: normal;
+        color: #000;
+      }
+      .station {
+        margin-top: 8px;
+        font-size: 12px;
+        span {
+          &::after {
+            content: '/';
+            padding: 0 5px;
+          }
+          &.ico-train {
+            background-image: url('../../public/icons/ico-train.svg');
+            background-repeat: no-repeat;
+            object-fit: contain;
+            padding-left: 18px;
+            &::after {
+              content: '';
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.modal-favourite {
+  .modal-content {
+    border-top-left-radius: 8px !important;
+    border-top-right-radius: 8px !important;
+    //position: fixed;
+    //bottom: 0;
+    //width: 100%;
+    height: 100px !important;
+    //background-color: #fff;
+    a {
+      color: black;
+      text-decoration: none !important;
+    }
+  }
+}
+
+@media (min-width: $screen-ios-428) {
+  .modal-favourite {
+    .modal-fullscreen {
+      position: absolute !important;
+      left: 50%;
+      transform: translate(-50%, 0%) !important;
+    }
+  }
+}

@@ -1,0 +1,77 @@
+.sign-page, .my-page {
+  .modal-form {
+    width: 100%;
+    border-radius: 8px;
+    background-color: #fff;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 48px;
+    z-index: 99;
+    background-color: transparent;
+  }
+  .image-header {
+    width: 160px;
+    height: 160px;
+    position: relative;
+    margin: 40px auto;
+  }
+  h1.header-title {
+    font-size: 32px;
+    text-align: center;
+    color: #111;
+  }
+  .signup-success-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111;
+  }
+  .signup-success-description {
+    font-size: 14px;
+    line-height: 1.71;
+    margin: 24px 0px 32px 0px;
+    color: #111110;
+  }
+  .input-group-policy {
+    text-align: center;
+    font-size: 14px;
+    span {
+      line-height: 1.71;
+      color: #111;
+    }
+  }
+  a{
+    color: black;
+  }
+  .sign-form {
+    margin-top: 40px;
+  }
+}
+
+@media (min-width: $screen-mb-320) {
+
+}
+
+@media (min-width: $screen-mb-375) {
+
+}
+
+@media (min-width: $screen-sm-min) {
+
+}
+
+// Medium devices (tablets, 768px and up)
+@media (min-width: $screen-md-min) {
+
+}
+// Large devices (desktops, 992px and up)
+@media (min-width: $screen-lg-min) {
+}
+
+// X-Large devices (large desktops, 1200px and up)
+@media (min-width: $screen-xl-min) {
+}
+
+// XX-Large devices (larger desktops, 1400px and up)
+@media (min-width: $screen-xxl-min) {
+
+}

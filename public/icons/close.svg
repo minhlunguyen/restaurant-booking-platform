@@ -1,0 +1,15 @@
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <filter color-interpolation-filters="auto" id="a">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 1.000000 0 0 0 0 1.000000 0 0 0 0 1.000000 0 0 0 1.000000 0"/>
+        </filter>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <circle fill="#111" cx="24" cy="24" r="24"/>
+        <g filter="url(#a)">
+            <g stroke="#111" stroke-width="2">
+                <path d="m14 14 20 20M34 14 14 34"/>
+            </g>
+        </g>
+    </g>
+</svg>

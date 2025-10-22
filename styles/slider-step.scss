@@ -1,0 +1,74 @@
+.example-mark {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #d3d3d3;
+  background-color: #fff;
+  cursor: pointer;
+  border-radius: 50%;
+  vertical-align: middle;
+  top: -6px;
+}
+
+.example-mark.example-mark-active {
+  border: 2px solid #000;
+  background-color: #000;
+  top: -6px;
+}
+
+.example-mark.example-mark-completed {
+  border: 2px solid #000;
+  background-color: #000;
+  top: -6px;
+}
+
+.example-thumb {
+  font-size: 0.9em;
+  text-align: center;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.example-thumb.active {
+  background-color: grey;
+}
+
+.example-track {
+  position: relative;
+  background: #eee;
+  height: 2px;
+}
+
+.example-track.example-track-0 {
+  background: #000;
+}
+
+.vertical-slider .example-thumb {
+  left: 1px;
+  width: 48px;
+  line-height: 40px;
+  height: 50px;
+}
+
+.vertical-slider .example-track {
+  left: 0px;
+}
+
+.vertical-slider {
+  height: 15px;
+  width: 75%;
+  margin: auto;
+}
+
+.feedback-text {
+  font-size: 12px;
+  color: #777777;
+  .feedback-text-right {
+    float: right;
+  }
+}
+.row-full{
+  width: 100vw;
+  margin-left: -18px;
+}
